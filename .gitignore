@@ -1,0 +1,94 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+
+# ---- Virtual Environments ----
+.venv/
+venv/
+env/
+ENV/
+.conda/
+.pyenv/
+pip-wheel-metadata/
+
+# ---- Environment & Secrets ----
+.env
+.env.*
+*.env
+*.ini
+*.cfg
+*.toml
+
+# ---- Build & Distribution ----
+build/
+dist/
+wheels/
+*.manifest
+*.spec
+
+# ---- Logs & Databases ----
+*.log
+*.sqlite
+*.db
+*.sql
+
+# ---- Jupyter & IPython ----
+.ipynb_checkpoints/
+*.ipynb
+profile_default/
+ipython_config.py
+
+# ---- VSCode / IDEs ----
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject/
+*.sublime-project
+*.sublime-workspace
+
+# ---- Testing ----
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+.cache/
+pytest_cache/
+nosetests.xml
+
+# ---- Django / Flask / FastAPI ----
+*.pot
+*.mo
+*.log
+media/
+staticfiles/
+instance/
+migrations/__pycache__/
+*.db.sqlite3
+
+# ---- Temporary & Backup ----
+*.bak
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- MyPy / Type Checking ----
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# ---- Other Tools ----
+__pypackages__/
+celerybeat-schedule
+*.sage.py
